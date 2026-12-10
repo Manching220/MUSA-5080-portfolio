@@ -3,13 +3,13 @@ title: "Final Project: Beyond Requests"
 subtitle: "Predicting high-risk, traffic-calming-eligible streets outside Philadelphia's public project pipeline"
 author: "Manching Ho"
 date: 2026-12-10
-description: "Team final project. My part: policy activation and equity analysis (Member C)."
+description: "Team final project. My part: policy activation and equity analysis."
 ---
 
 ## Links
 
 - **[Full group report](https://rowen37.github.io/MUSA-5080-portfolio/assignments/final-project/)**
-- **[My analysis report: Policy Activation and Equity](https://rowen37.github.io/MUSA-5080-portfolio/assignments/final-project/member3_section.html)** (Member C)
+- **[My analysis report: Policy Activation and Equity](final-project/policy-equity-report.qmd)**
 - **[Group GitHub repository](https://github.com/rowen37/MUSA-5080-portfolio/tree/main/assignments/final-project)**
 
 ## Project summary
@@ -18,11 +18,11 @@ Philadelphia's Traffic Calming Program mostly responds to resident requests, and
 
 ## Team contributions
 
-- **Frankie** (Member A) built the data pipeline: the starter-data release, data cleaning, crash-to-segment linkage, the segment-year outcome panel, feature engineering and data validation.
-- **Qiwen Bian** (Member B) developed and validated the crash-risk models and produced the 2024 and 2025 risk rankings.
-- **Manching Ho** (Member C, me) led the policy activation and equity analysis.
+- **Frankie** built the data pipeline: the starter-data release, data cleaning, crash-to-segment linkage, the segment-year outcome panel, feature engineering and data validation.
+- **Qiwen Bian** developed and validated the crash-risk models and produced the 2024 and 2025 risk rankings.
+- **Manching Ho** (me) led the policy activation and equity analysis.
 
-## My contribution: Member C, Policy Activation and Equity Analysis
+## My contribution: Policy Activation and Equity Analysis
 
 I wrote `R/06_policy_activation.R`, `R/07_equity_analysis.R` and `R/08_policy_recommendations.R`, which take the team's risk scores and audit the traffic-calming workflow in five steps:
 
@@ -34,4 +34,4 @@ I wrote `R/06_policy_activation.R`, `R/07_equity_analysis.R` and `R/08_policy_re
 
 Based on these results I recommend a proactive review track next to resident requests, reporting activation gaps by neighborhood each program cycle, keeping resident requests open everywhere, and reviewing eligibility rules for high-risk arterials that are currently ineligible.
 
-The full methods, figures, tables and limitations are in [my analysis report](https://rowen37.github.io/MUSA-5080-portfolio/assignments/final-project/member3_section.html).
+The full methods, figures, tables and limitations are in [my analysis report](final-project/policy-equity-report.qmd).
