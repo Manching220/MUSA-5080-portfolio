@@ -1,0 +1,37 @@
+---
+title: "Final Project: Beyond Requests"
+subtitle: "Predicting high-risk, traffic-calming-eligible streets outside Philadelphia's public project pipeline"
+author: "Manching Ho"
+date: 2026-12-10
+description: "Team final project. My part: policy activation and equity analysis (Member C)."
+---
+
+## Links
+
+- **[Full group report](https://rowen37.github.io/MUSA-5080-portfolio/assignments/final-project/)**
+- **[My analysis report: Policy Activation and Equity](https://rowen37.github.io/MUSA-5080-portfolio/assignments/final-project/member3_section.html)** (Member C)
+- **[Group GitHub repository](https://github.com/rowen37/MUSA-5080-portfolio/tree/main/assignments/final-project)**
+
+## Project summary
+
+Philadelphia's Traffic Calming Program mostly responds to resident requests, and its public workflow data show which street segments are eligible for review and which have moved into review, petition, scheduling or construction. Our team predicted future injury-crash risk for every street segment in the city and then asked which high-risk, eligible segments have not yet entered that pipeline. The product is a ranked list of eligible segments for proactive field review, together with an audit of whether the current request-driven process reaches high-risk streets equally across neighborhoods.
+
+## Team contributions
+
+- **Frankie** (Member A) built the data pipeline: the starter-data release, data cleaning, crash-to-segment linkage, the segment-year outcome panel, feature engineering and data validation.
+- **Qiwen Bian** (Member B) developed and validated the crash-risk models and produced the 2024 and 2025 risk rankings.
+- **Manching Ho** (Member C, me) led the policy activation and equity analysis.
+
+## My contribution: Member C, Policy Activation and Equity Analysis
+
+I wrote `R/06_policy_activation.R`, `R/07_equity_analysis.R` and `R/08_policy_recommendations.R`, which take the team's risk scores and audit the traffic-calming workflow in five steps:
+
+1. **Policy activation.** Does public workflow status track predicted injury-crash risk? Activation is between 35.9% and 41.0% across the first eight 2025 risk deciles and 52.2% in the top decile.
+2. **High-risk unactivated streets and spatial gaps.** In the 2025 top 10% of predicted risk, 836 segments are eligible but not activated, and 47.8% of high-risk eligible-or-activated segments are not activated. North and Lower North Philadelphia hold 34.1% of these candidates.
+3. **Policy equity.** Among top-10% segments, activation rises from 46.8% in the lowest-income quartile to 71.7% in the highest. In a logistic regression that holds predicted risk constant, each additional $10,000 of tract median income multiplies the odds of activation by 1.101.
+4. **Model fairness.** On the 2024 held-out year, the model's false negative rate rises from 46.6% in the lowest-income quartile to 61.0% in the highest, while its false positive rate falls from 9.7% to 3.4%.
+5. **Policy prioritization.** With capacity for 500 reviews, ranking eligible, unactivated segments by risk finds 188 actionable segments that had a 2024 injury crash. Taking the city-wide top 500 and keeping only the eligible ones finds 46, and a random draw of 500 eligible segments about 28.
+
+Based on these results I recommend a proactive review track next to resident requests, reporting activation gaps by neighborhood each program cycle, keeping resident requests open everywhere, and reviewing eligibility rules for high-risk arterials that are currently ineligible.
+
+The full methods, figures, tables and limitations are in [my analysis report](https://rowen37.github.io/MUSA-5080-portfolio/assignments/final-project/member3_section.html).

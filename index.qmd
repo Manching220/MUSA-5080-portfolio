@@ -24,6 +24,7 @@ Urban Planning, and I'm interested in using spatial tools to understand urban is
 
 - **[Weekly Notes](weekly-notes/index.qmd)** — what I'm learning each week
 - **[Assignments](assignments/index.qmd)** — analyses completed for the course
+- **[Final Project: Beyond Requests](assignments/final-project.qmd)** — team project on Philadelphia's traffic-calming program; my part is the policy activation and equity analysis
 - **[About](about.qmd)** — more background and how to reach me
 
 ## Get in Touch
